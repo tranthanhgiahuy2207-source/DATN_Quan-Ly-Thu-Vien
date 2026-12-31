@@ -1,0 +1,21 @@
+# CMND|Họ tên|Email|Số điện thoại|Loại thẻ (0=Thường,1=VIP,2=Cán bộ/GV)
+266449239|Vũ Thanh Vy|vyvu1@example.com|0952807001|0
+275890092|Hoàng Minh An|anhoang2@example.com|0983166323|0
+270202125|Vũ Thị Tuấn|tuanvu3@example.com|0986675347|2
+198530417|Võ Ngọc Hòa|hoavo4@example.com|0933115921|0
+132751084|Phan Thị Vy|vyphan5@example.com|0982445607|0
+624170066|Hoàng Hữu Tuấn|tuanhoang6@example.com|0921283576|1
+450309952|Đặng Văn Hương|huongdang7@example.com|0941775888|2
+186481882|Hoàng Minh Bình|binhhoang8@example.com|0990187916|1
+613925716|Đặng Quốc Mai|maidang9@example.com|0980252016|0
+119580163|Võ Hữu Phúc|phucvo10@example.com|0901981524|2
+841370399|Phạm Minh Yến|yenpham11@example.com|0936385607|0
+925479381|Lê Quốc Lan|lanle12@example.com|0919796780|0
+668586359|Phạm Quốc Bình|binhpham13@example.com|0972438546|1
+746623761|Đặng Văn Tuấn|tuandang14@example.com|0982819539|0
+967316059|Lê Quốc Uyên|uyenle15@example.com|0911660330|0
+501835595|Lê Ngọc Phúc|phucle16@example.com|0914203817|0
+653501940|Nguyễn Minh Yến|yennguyen17@example.com|0903704121|0
+794014949|Nguyễn Minh Mai|mainguyen18@example.com|0907418288|0
+676341233|Võ Minh Nam|namvo19@example.com|0967130066|0
+291631126|Vũ Thanh Mai|maivu20@example.com|0923283856|0

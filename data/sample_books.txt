@@ -1,0 +1,65 @@
+# ISBN|Tên sách|Tác giả|Thể loại|Năm XB|Số lượng
+9781588139986|Lập trình C++ cơ bản|Đặng Hữu Phước|Lập trình|2025|5
+9789730911411|Lập trình C++ nâng cao|Bùi Thị Lan|Lập trình|1990|5
+9785364556813|Lập trình Python cho người mới|Lương Kim Oanh|Lập trình|2011|2
+9788844729400|Lập trình Java hướng đối tượng|Huỳnh Mai Linh|Lập trình|2013|4
+9787616987161|Lập trình Web với JavaScript|Đỗ Minh Quân|Lập trình|2021|5
+9788469788097|Lập trình song song|Phạm Ngọc Anh|Lập trình|1998|2
+9788196727314|Lập trình hàm|Phan Đức Long|Lập trình|2019|5
+9788486488765|Lập trình Android|Đặng Hữu Phước|Lập trình|2002|4
+9784002978758|Cấu trúc dữ liệu và giải thuật|Dương Quang Trung|Tin học|2002|4
+9787787680458|Cây nhị phân tìm kiếm|Bùi Thị Lan|Tin học|1996|5
+9788472671478|Bảng băm và ứng dụng|Vũ Thanh Tâm|Tin học|1996|3
+9786270107984|Đồ thị và thuật toán|Dương Quang Trung|Tin học|1995|3
+9783190845200|Nhập môn trí tuệ nhân tạo|Vũ Thanh Tâm|Tin học|2021|3
+9788379298419|Cơ sở dữ liệu quan hệ|Đặng Hữu Phước|Tin học|2000|3
+9789486628366|Mạng máy tính căn bản|Nguyễn Minh Khang|Tin học|1996|5
+9781055008753|Hệ điều hành Linux|Phan Đức Long|Tin học|2009|5
+9785177992297|Giải tích một biến|Đỗ Minh Quân|Toán học|2003|5
+9789579318600|Đại số tuyến tính|Phạm Ngọc Anh|Toán học|2001|2
+9788073702830|Xác suất thống kê|Võ Anh Tuấn|Toán học|2023|3
+9782264686169|Toán rời rạc|Hoàng Gia Huy|Toán học|2001|4
+9782477647254|Phương trình vi phân|Đỗ Minh Quân|Toán học|2020|5
+9781884133015|Lý thuyết số|Dương Quang Trung|Toán học|2019|4
+9786820525893|Hình học giải tích|Võ Anh Tuấn|Toán học|2024|3
+9781948939492|Logic toán|Hoàng Gia Huy|Toán học|2025|3
+9781416210528|Vật lý đại cương|Phan Đức Long|Khoa học|1996|4
+9784914524418|Hóa học hữu cơ|Nguyễn Minh Khang|Khoa học|2016|4
+9786001304118|Sinh học tế bào|Phan Đức Long|Khoa học|2025|4
+9785799065935|Thiên văn học nhập môn|Ngô Thảo Vy|Khoa học|2019|5
+9781584645061|Lịch sử Trái Đất|Dương Quang Trung|Khoa học|1991|4
+9785414659082|Vũ trụ quanh ta|Vũ Thanh Tâm|Khoa học|2002|2
+9781291102857|Khoa học vật liệu|Ngô Thảo Vy|Khoa học|2009|2
+9786925666361|Năng lượng tái tạo|Phan Đức Long|Khoa học|2004|3
+9782808864237|Đêm không ngủ|Nguyễn Minh Khang|Tiểu thuyết|1991|4
+9788764529128|Con đường xa|Đỗ Minh Quân|Tiểu thuyết|1992|4
+9785850037031|Mùa hoa cải|Phan Đức Long|Tiểu thuyết|2022|3
+9786538453556|Bến sông chiều|Bùi Thị Lan|Tiểu thuyết|2019|5
+9789432627054|Gió qua thung lũng|Huỳnh Mai Linh|Tiểu thuyết|2023|5
+9780214584213|Ngọn đèn đêm|Dương Quang Trung|Tiểu thuyết|1991|3
+9789490668822|Người lữ khách|Đỗ Minh Quân|Tiểu thuyết|1996|2
+9782658440933|Cánh đồng bất tận|Lê Quốc Bảo|Tiểu thuyết|2008|4
+9788452630976|Chú chó nhỏ dũng cảm|Đặng Hữu Phước|Thiếu nhi|2012|3
+9788025822012|Phiêu lưu ở rừng xanh|Đỗ Minh Quân|Thiếu nhi|1990|4
+9781543829938|Cô bé quàng khăn|Lê Quốc Bảo|Thiếu nhi|1996|4
+9787116494152|Cậu bé ham học|Bùi Thị Lan|Thiếu nhi|2021|2
+9788835795117|Thế giới động vật|Võ Anh Tuấn|Thiếu nhi|1995|5
+9784432568857|Truyện cổ tích Việt Nam|Vũ Thanh Tâm|Thiếu nhi|2021|5
+9785237355697|Bé tập vẽ|Đặng Hữu Phước|Thiếu nhi|2003|3
+9787926451543|Hành trình đến Mặt Trăng|Huỳnh Mai Linh|Thiếu nhi|2018|4
+9782843528149|Nguyên lý kinh tế vi mô|Hoàng Gia Huy|Kinh tế|2019|5
+9786085651788|Quản trị tài chính|Đỗ Minh Quân|Kinh tế|2003|5
+9785506204848|Marketing căn bản|Lê Quốc Bảo|Kinh tế|2011|5
+9787750031454|Khởi nghiệp tinh gọn|Nguyễn Minh Khang|Kinh tế|2003|5
+9788495183804|Kinh tế học hành vi|Trần Thu Hà|Kinh tế|1999|4
+9783739241968|Đầu tư cho người mới|Lương Kim Oanh|Kinh tế|2023|3
+9781046028838|Thương mại điện tử|Dương Quang Trung|Kinh tế|2020|4
+9785559747545|Kế toán doanh nghiệp|Nguyễn Minh Khang|Kinh tế|2021|3
+9780754735489|Thói quen hiệu quả|Huỳnh Mai Linh|Kỹ năng sống|2015|4
+9783906188478|Nghệ thuật giao tiếp|Ngô Thảo Vy|Kỹ năng sống|1995|4
+9787555218241|Quản lý thời gian|Huỳnh Mai Linh|Kỹ năng sống|2023|5
+9781930733688|Tư duy phản biện|Huỳnh Mai Linh|Kỹ năng sống|2023|3
+9788347285564|Sống tối giản|Đỗ Minh Quân|Kỹ năng sống|2024|3
+9782982229006|Tự tin trước đám đông|Hoàng Gia Huy|Kỹ năng sống|2009|3
+9782485272202|Đọc nhanh hiểu sâu|Võ Anh Tuấn|Kỹ năng sống|2001|3
+9786978043850|Học cách học|Dương Quang Trung|Kỹ năng sống|2024|2
