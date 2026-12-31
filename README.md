@@ -4,7 +4,7 @@
 -Giảng viên hướng dẫn: Lương An Vinh
 
 -Sinh viên thực hiện: 
-  - Trần Thanh Gia Huy - MSSV: DH52400540
+  - Trần Thanh Gia Huy - MSSV: DH52400540 - Lớp: D24_TH01
 ---
 # Giới thiệu chung
 - Đồ án xây dựng phần mềm quản lý thư viện bằng ngôn ngữ "C++".
@@ -87,6 +87,6 @@ Yêu cầu: g++ hỗ trợ C++11 (hoặc Dev-C++, Code::Blocks, Visual Studio).
 | 5 | ☑ LinkedList ☑ Dynamic Array ☐ File I/O |
 | 6 | ☑ Mượn sách ☑ Trả sách ☑ Tính phạt |
 | 7 | ☑ Graph ☑ BFS/DFS ☑ Thống kê top 10 |
-| 8 | ☐ CTDL mới (Trie) ☐ Tích hợp ☐ Demo |
-| 9 | ☐ Unit test ☐ Bảng so sánh ☐ User manual |
+| 8 | ☑ CTDL mới (Trie) ☑ Tích hợp ☑ Demo |
+| 9 | ☑ Unit test ☑ Bảng so sánh ☑ User manual |
 | 10 | ☐ Báo cáo ☐ Video ☐ Slide ☐ Nộp + ký |
