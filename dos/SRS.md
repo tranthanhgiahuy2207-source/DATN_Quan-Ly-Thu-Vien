@@ -29,7 +29,7 @@ Dữ liệu lưu trên file nhị phân (.dat) và văn bản (.txt), không s�
 | F15 | Gợi ý sách liên quan dựa trên lịch sử mượn | Có |
 | F16 | Tự đọc dữ liệu khi khởi động, tự ghi khi thay đổi và khi thoát | Có |
 | F17 | Sao lưu dữ liệu theo ngày | Có |
-| F18 | Đăng nhập phân quyền; giao diện màu; đa ngôn ngữ | Mở rộng (chưa làm) |
+| F18 | Đăng nhập phân quyền; giao diện màu; đa ngôn ngữ | Mở rộng |
 
 ## 4. Quy tắc nghiệp vụ
 
